@@ -1,0 +1,44 @@
+{
+  "title": "NFDI4Energy Industry Requirements: Written, structured list of requirements (D3.1.2.2)",
+  "upload_type": "dataset",
+  "description": "<p>Living requirements catalogue of NFDI4Energy Deliverable D3.1.2.2: requirements that industry partners place on their participation in the NFDI4Energy research data infrastructure, in particular on data sharing with energy research. Each requirement has a MoSCoW priority, an implementation status, the services addressing it and the sources it was derived from. Maintained at https://github.com/fritzphilipp/industry-requirements and displayed at https://fritzphilipp.github.io/industry-requirements/.</p>",
+  "creators": [
+    {
+      "name": "Fritz, Philipp",
+      "affiliation": "Karlsruhe Institute of Technology"
+    },
+    {
+      "name": "Speck, Christina",
+      "affiliation": "Karlsruhe Institute of Technology"
+    },
+    {
+      "name": "Pan, Zhiyu",
+      "affiliation": "RWTH Aachen University"
+    },
+    {
+      "name": "Gao, Yuting",
+      "affiliation": "RWTH Aachen University"
+    },
+    {
+      "name": "Seiwerth, Corinna",
+      "affiliation": "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+    },
+    {
+      "name": "Halikulov, Nurbek",
+      "affiliation": "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+    },
+    {
+      "name": "Wirtz, Nikolaus",
+      "affiliation": "Fraunhofer-Gesellschaft"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "NFDI4Energy",
+    "requirements",
+    "industry",
+    "data sharing",
+    "research data infrastructure"
+  ],
+  "notes": "Funded by the German Research Foundation (DFG) – 501865131 within the German National Research Data Infrastructure (NFDI)."
+}

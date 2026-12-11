@@ -1,0 +1,17 @@
+# Vendored libraries
+
+Bundled locally so that the site works without third-party CDNs (no external requests from visitors' browsers).
+`datatables.bundle.min.js` / `.css` are plain concatenations of the minified files below, unchanged.
+
+| Library | Version | Licence |
+|---|---|---|
+| jQuery | 3.7.1 | MIT |
+| JSZip | 3.10.1 | MIT or GPL-3.0 (used under MIT) |
+| Papa Parse | 5.4.1 | MIT |
+| DataTables (+ dt styling) | 2.2.1 | MIT |
+| DataTables Buttons | 3.2.0 | MIT |
+| DataTables SearchPanes | 2.3.3 | MIT |
+| DataTables Select | 3.0.0 | MIT |
+| DataTables FixedHeader | 4.0.1 | MIT |
+
+To update, install the packages with npm and concatenate the `*.min.js` / `*.min.css` files in the same order (see the comments in the bundle).

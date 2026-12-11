@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this catalogue, please cite it as below."
+title: "NFDI4Energy Industry Requirements: Written, structured list of requirements (D3.1.2.2)"
+type: dataset
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/fritzphilipp/industry-requirements"
+url: "https://fritzphilipp.github.io/industry-requirements/"
+authors:
+  - family-names: Fritz
+    given-names: Philipp
+    affiliation: Karlsruhe Institute of Technology
+  - family-names: Speck
+    given-names: Christina
+    affiliation: Karlsruhe Institute of Technology
+  - family-names: Pan
+    given-names: Zhiyu
+    affiliation: RWTH Aachen University
+  - family-names: Gao
+    given-names: Yuting
+    affiliation: RWTH Aachen University
+  - family-names: Seiwerth
+    given-names: Corinna
+    affiliation: Friedrich-Alexander-Universität Erlangen-Nürnberg
+  - family-names: Halikulov
+    given-names: Nurbek
+    affiliation: Friedrich-Alexander-Universität Erlangen-Nürnberg
+  - family-names: Wirtz
+    given-names: Nikolaus
+    affiliation: Fraunhofer-Gesellschaft
+keywords:
+  - NFDI4Energy
+  - requirements
+  - industry
+  - data sharing
+  - research data infrastructure

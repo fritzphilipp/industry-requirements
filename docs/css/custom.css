@@ -1,0 +1,58 @@
+:root {
+  --md-primary-fg-color: #F59678;
+  --md-primary-fg-color--dark: #d9785b;
+}
+.md-main .md-grid { max-width: 98%; }
+
+/* summary tiles */
+.req-summary { display: flex; flex-wrap: wrap; gap: .6rem; margin: .8rem 0 1.2rem; }
+.req-summary div { border: 1px solid var(--md-default-fg-color--lightest); border-radius: 6px; padding: .5rem .9rem; min-width: 7.5rem; }
+.req-summary b { display: block; font-size: 1.4rem; line-height: 1.2; }
+.req-summary span { font-size: .7rem; color: var(--md-default-fg-color--light); }
+
+/* table */
+#req-table { font-size: .72rem; }
+#req-table td { vertical-align: top; }
+#req-table tbody tr[role="row"], #req-table tbody tr:not(.child) { cursor: pointer; }
+#req-table tr.highlight > td { background: #fdeee8 !important; }
+.req-id { font-weight: 600; white-space: nowrap; }
+.badge { display: inline-block; padding: .05rem .45rem; border-radius: 999px; font-size: .66rem; font-weight: 600; white-space: nowrap; }
+.prio-must { background: #b4382a; color: #fff; }
+.prio-should { background: #e8875f; color: #fff; }
+.prio-could { background: #f3d3c3; color: #5a2a1a; }
+.prio-won-t-this-phase- { background: #e2e2e2; color: #555; }
+.status-implemented { background: #2e7d4f; color: #fff; }
+.status-implemented-in-parts { background: #8cc6a2; color: #123; }
+.status-in-development { background: #3a6fb0; color: #fff; }
+.status-planned { background: #a9c4e6; color: #123; }
+.status-under-discussion { background: #f1d27a; color: #3a2c00; }
+.status-not-covered { background: #e2e2e2; color: #555; }
+.status-withdrawn { background: #fff; color: #777; border: 1px dashed #999; }
+
+/* detail row */
+.req-details { display: grid; grid-template-columns: 9rem 1fr; gap: .25rem 1rem; margin: .3rem .5rem .6rem 2rem; font-size: .72rem; }
+.req-details dt { font-weight: 600; color: var(--md-default-fg-color--light); }
+.req-details dd { margin: 0; }
+.req-details .code { font-family: var(--md-code-font-family); font-weight: 600; border-bottom: 1px dotted; cursor: help; }
+
+/* search panes and buttons inside Material theme */
+div.dtsp-panesContainer { font-size: .7rem; }
+div.dt-buttons > .dt-button { font-size: .7rem; }
+.dt-container .dt-search input { font-size: .75rem; }
+
+@media (max-width: 760px) {
+  .req-details { grid-template-columns: 1fr; margin-left: .5rem; }
+}
+@media (max-width: 760px) {
+  .req-summary div { min-width: 0; flex: 1 1 40%; padding: .35rem .6rem; }
+  .req-summary b { font-size: 1.1rem; }
+  .dt-container { overflow-x: auto; }
+}
+@media (max-width: 760px) {
+  #req-table th, #req-table td { padding: 6px 4px !important; }
+  #req-table th.dt-control, #req-table td.dt-control { width: 14px; }
+  .req-details { max-width: calc(100vw - 3rem); margin: .3rem 0 .6rem .3rem; }
+  .req-details dd { overflow-wrap: anywhere; }
+  .badge { font-size: .6rem; padding: .05rem .35rem; }
+}
+@media (max-width: 760px) { .badge { white-space: normal; } }

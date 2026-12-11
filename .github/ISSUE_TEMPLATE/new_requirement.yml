@@ -1,0 +1,87 @@
+name: New requirement
+description: Propose a new requirement for the industry requirements catalogue.
+title: "[New requirement]: "
+labels: ["new requirement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing. Please describe the need rather than a specific solution; you can add solution ideas below.
+        The fields correspond to the [schema](https://fritzphilipp.github.io/industry-requirements/content/schema/).
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: e.g. Templates for Data Usage Agreements
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Requirement
+      description: One sentence, phrased "NFDI4Energy shall …".
+      placeholder: NFDI4Energy shall provide …
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale
+      description: Why is this needed? Who raised it, in which context?
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - LBA – Legal basis and agreements
+        - CDR – Confidentiality and disclosure risk
+        - ACG – Access control and governance
+        - DQD – Data quality and documentation
+        - FI – Findability and interoperability
+        - INM – Incentives and motivation
+        - UI – User interface
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Role
+      options:
+        - Data provider
+        - Data user
+        - Both roles
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Requirement type
+      options:
+        - Functional
+        - Non-functional
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Suggested priority
+      description: Final prioritisation is done by the maintainers.
+      options:
+        - Must
+        - Should
+        - Could
+        - Won't (this phase)
+  - type: input
+    id: sources
+    attributes:
+      label: Source
+      description: Where does the requirement come from (workshop, interview, paper, other consortium …)? Use existing source codes if possible.
+  - type: textarea
+    id: solution
+    attributes:
+      label: Possible solution (optional)
+  - type: input
+    id: creator
+    attributes:
+      label: Your name or ORCID, and institution or ROR (optional)

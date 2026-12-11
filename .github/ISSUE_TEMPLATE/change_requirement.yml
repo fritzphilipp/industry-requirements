@@ -1,0 +1,44 @@
+name: Change of an existing requirement
+description: Report a new implementation status, a service addressing a requirement, or a correction.
+title: "[Change]: "
+labels: ["change"]
+body:
+  - type: input
+    id: id
+    attributes:
+      label: Requirement ID
+      placeholder: e.g. ACG-04
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of change
+      options:
+        - Status changed
+        - Service now addresses this requirement
+        - Wording / content correction
+        - Priority should change
+        - Requirement should be withdrawn or merged
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: New status (if applicable)
+      options:
+        - Implemented
+        - Implemented in parts
+        - In development
+        - Planned
+        - Under discussion
+        - Not covered
+        - Withdrawn
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What changed, which service is concerned, links to documentation or releases.
+    validations:
+      required: true

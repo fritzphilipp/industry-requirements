@@ -1,0 +1,16 @@
+Code,Source,Description
+WS-24,Design thinking workshop with industry partners,Workshop with partners from the NFDI4Energy industry network; chances and challenges of FAIR energy data collected and clustered along the roles of data provision and data request. Documented in D3.1.2.1.
+SURV,Online survey of the industry partner network,"Online survey distributed via the industry partner newsletter, September–October 2023 (n = 13); see “Online survey results”."
+EW-25,"Interactive poster and debriefing, E-World 2025",Interactive poster with structured debriefing at the NFDI4Energy booth at E-World Energy & Water 2025; see “E-World 2025 results”.
+INT-01,"Expert interview, distribution system operator",Practitioner at a distribution system operator with a research background; see “Interview results”.
+INT-02,"Expert interview, energy supplier",Product owner for home energy management systems at a large energy supplier; see “Interview results”.
+LIT-01,Lefebvre et al. (2025),Design theory for horizontal data sharing communities; used for meta-requirements and justificatory knowledge.
+LIT-02,Dotter et al. (2025),"Population survey on willingness to share health data; used as an analogy for the drivers of sharing willingness (institutional trust, privacy concerns, digital literacy)."
+LIT-03,Regulatory sources,EU Data Act and sector-specific rules on metering and consumption data.
+LIT-04,"Desai, Ritchie & Welpton (2016)","Five Safes framework, used as the governance structure of the Data Sharing Guidelines."
+NFDI-01,NFDI4Health,"Personal Health Train, DataSHIELD, anonymisation and synthetic data workflow."
+NFDI-02,BERD@NFDI,Secure data marketplace for the controlled exchange of data between researchers and industrial organisations; interactive virtual assistant for GDPR questions.
+NFDI-03,NFDI4Ing,Work on data quality metrics.
+NFDI-04,Base4NFDI,"Base services IAM4NFDI (identity and access management), TS4NFDI (terminology) and DMP4NFDI (data management planning)."
+ECO-01,energy data-X,"Gaia-X lighthouse project building a cross-sector data space for the energy sector; data remain with their owner, exchange via connectors."
+FAIR,Wilkinson et al. (2016),FAIR guiding principles.

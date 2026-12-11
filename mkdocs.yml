@@ -1,0 +1,41 @@
+# Repository currently hosted under the personal account fritzphilipp.
+# When moving it to the NFDI4Energy organisation, replace "fritzphilipp" in all files (git grep fritzphilipp).
+site_name: NFDI4Energy Industry Requirements
+site_description: Requirements of industry partners for participation and data sharing in NFDI4Energy (Deliverable D3.1.2.2)
+site_url: https://fritzphilipp.github.io/industry-requirements/
+repo_url: https://github.com/fritzphilipp/industry-requirements
+repo_name: fritzphilipp/industry-requirements
+edit_uri: edit/main/docs/
+docs_dir: docs
+copyright: NFDI4Energy · CC BY 4.0
+
+theme:
+  name: material
+  favicon: img/nfdi4energy_icon_rgb_small.png
+  logo: img/nfdi4energy_logo_cut.png
+  font: false
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - content.action.edit
+
+extra_css:
+  - vendor/datatables.bundle.min.css
+  - css/custom.css
+
+hooks:
+  - hooks/prepare.py
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Requirements Table: content/requirements-table.md
+  - Catalogue (text): content/catalogue.md
+  - Schema: content/schema.md
+  - Contribute: content/contribute.md

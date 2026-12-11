@@ -1,0 +1,8 @@
+site/
+.venv/
+__pycache__/
+.cache/
+# generated at build time
+docs/data/
+docs/content/catalogue.md
+*.docx
