@@ -14,3 +14,4 @@ NFDI-03,NFDI4Ing,Work on data quality metrics.
 NFDI-04,Base4NFDI,"Base services IAM4NFDI (identity and access management), TS4NFDI (terminology) and DMP4NFDI (data management planning)."
 ECO-01,energy data-X,"Gaia-X lighthouse project building a cross-sector data space for the energy sector; data remain with their owner, exchange via connectors."
 FAIR,Wilkinson et al. (2016),FAIR guiding principles.
+REV-26,Internal TA3 review of the catalogue (Dec 2026),"Review of abstraction level, industry relevance and overlaps of the requirements by the TA3 team"

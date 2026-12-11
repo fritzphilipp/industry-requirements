@@ -56,3 +56,12 @@ div.dt-buttons > .dt-button { font-size: .7rem; }
   .badge { font-size: .6rem; padding: .05rem .35rem; }
 }
 @media (max-width: 760px) { .badge { white-space: normal; } }
+
+/* two-level structure */
+#req-table tr.meta-row > td { background: #f6efe9; }
+#req-table tr.meta-row .req-id { font-size: .8rem; }
+.level-tag { font-size: .58rem; text-transform: uppercase; letter-spacing: .04em; color: #9a5b42; font-weight: 700; }
+.derived { color: var(--md-default-fg-color--light); }
+#req-table tr.withdrawn-row > td { color: #999; text-decoration: line-through; text-decoration-color: #ccc; }
+#req-table tr.withdrawn-row .badge { text-decoration: none; }
+.withdrawn-toggle { display: inline-block; font-size: .72rem; margin: 0 0 .4rem; cursor: pointer; }

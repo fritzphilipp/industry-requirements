@@ -11,11 +11,13 @@ The repository is based on the [NFDI4Energy requirements template](https://githu
 | Path | Purpose |
 |---|---|
 | `requirements/requirements.csv` | **The catalogue: master copy.** One row per requirement. |
-| `requirements/sources.csv` | Source codes (WS-24, INT-01, …) used in the `Sources` column. |
+| `requirements/schema.json` | Field definitions: DCMI Metadata Terms plus catalogue extensions, mandatory fields, allowed values. |
+| `requirements/sources.csv` | Source codes (WS-24, INT-01, …) used in the `source` column. |
+| `CHANGELOG.md` | Changes to the catalogue, per version. |
 | `docs/` | Website (MkDocs Material). `docs/content/catalogue.md` and `docs/data/` are generated, do not edit them. |
 | `scripts/validate.py` | Checks IDs, allowed values and cross-references. Runs on every pull request and before each deployment. |
-| `scripts/build_catalogue.py` | Generates the text view of the catalogue; with `--docx` also the tables for the deliverable in Word. |
-| `scripts/import_docx.py` | One-off import from the Word version of the deliverable (already done). |
+| `scripts/build_catalogue.py` | Generates the text view and the JSON-LD export (DCMI terms) of the catalogue; with `--docx` also the tables for the deliverable in Word. |
+| `scripts/import_docx.py` | One-off import from the Word version of the deliverable (already done; produces the original column names of v1.0.0). |
 | `.github/workflows/` | Deployment to GitHub Pages on push to `main`; validation on pull requests. |
 
 ## Contributing

@@ -7,6 +7,9 @@ coverage table and Appendix A and writes requirements/requirements.csv and
 requirements/sources.csv. Tracked changes are read as accepted (insertions
 kept, deletions dropped). After the initial import the CSV files are the
 master copy; do not re-run this script over edited CSVs.
+
+Note: this script produces the schema of the first import (v1.0.0). Since v1.1.0
+the columns are named after DCMI Metadata Terms (see requirements/schema.json).
 """
 import collections
 import csv

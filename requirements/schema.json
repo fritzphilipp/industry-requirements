@@ -1,0 +1,44 @@
+{
+  "description": "Field definitions of requirements.csv. Fields with a 'term' are DCMI Metadata Terms (http://purl.org/dc/terms/); the others are extensions of this catalogue (namespace 'n4ereq'). Read by scripts/validate.py, scripts/build_catalogue.py and the website.",
+  "namespaces": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "n4ereq": "https://fritzphilipp.github.io/industry-requirements/content/schema/#"
+  },
+  "fields": [
+    {"name": "identifier", "label": "ID", "term": "dcterms:identifier", "obligation": "mandatory"},
+    {"name": "title", "label": "Title", "term": "dcterms:title", "obligation": "mandatory"},
+    {"name": "description", "label": "Requirement", "term": "dcterms:description", "obligation": "mandatory"},
+    {"name": "rationale", "label": "Rationale", "term": "n4ereq:rationale", "obligation": "optional"},
+    {"name": "possibleSolution", "label": "Possible solution", "term": "n4ereq:possibleSolution", "obligation": "optional"},
+    {"name": "subject", "label": "Category", "term": "dcterms:subject", "obligation": "mandatory",
+     "values": ["LBA – Legal basis and agreements", "CDR – Confidentiality and disclosure risk", "ACG – Access control and governance", "DQD – Data quality and documentation", "FI – Findability and interoperability", "INM – Incentives and motivation", "UI – User interface"]},
+    {"name": "level", "label": "Level", "term": "n4ereq:level", "obligation": "mandatory", "values": ["Meta-requirement", "Requirement"]},
+    {"name": "isPartOf", "label": "Parent", "term": "dcterms:isPartOf", "obligation": "mandatory for active requirements; empty for meta-requirements"},
+    {"name": "type", "label": "Type", "term": "dcterms:type", "obligation": "mandatory", "values": ["Functional", "Non-functional"]},
+    {"name": "audience", "label": "Role", "term": "dcterms:audience", "obligation": "mandatory", "values": ["Data provider", "Data user", "Both roles"]},
+    {"name": "priority", "label": "Priority", "term": "n4ereq:priority", "obligation": "mandatory", "values": ["Must", "Should", "Could", "Won't (this phase)"]},
+    {"name": "status", "label": "Status", "term": "n4ereq:status", "obligation": "mandatory for requirements; optional for meta-requirements",
+     "values": ["Implemented", "Implemented in parts", "In development", "Planned", "Under discussion", "Not covered", "Withdrawn"]},
+    {"name": "statusScope", "label": "Status scope", "term": "n4ereq:statusScope", "obligation": "optional", "values": ["NFDI4Energy", "NFDI", "Other"]},
+    {"name": "addressingServices", "label": "Addressing services", "term": "n4ereq:addressingServices", "obligation": "optional", "multiple": true},
+    {"name": "source", "label": "Sources", "term": "dcterms:source", "obligation": "mandatory", "multiple": true},
+    {"name": "relation", "label": "Related", "term": "dcterms:relation", "obligation": "optional", "multiple": true},
+    {"name": "isReplacedBy", "label": "Replaced by", "term": "dcterms:isReplacedBy", "obligation": "optional; only for withdrawn entries"},
+    {"name": "validationOfGoal", "label": "Validation of goal", "term": "n4ereq:validationOfGoal", "obligation": "optional"},
+    {"name": "contributor", "label": "Responsibility", "term": "dcterms:contributor", "obligation": "optional"},
+    {"name": "creator", "label": "Creator", "term": "dcterms:creator", "obligation": "recommended"},
+    {"name": "creatorAffiliation", "label": "Creator affiliation", "term": "n4ereq:creatorAffiliation", "obligation": "recommended"},
+    {"name": "created", "label": "Created", "term": "dcterms:created", "obligation": "recommended"},
+    {"name": "modified", "label": "Modified", "term": "dcterms:modified", "obligation": "optional"}
+  ],
+  "catalogue": {
+    "dcterms:title": "NFDI4Energy Industry Requirements",
+    "dcterms:description": "Requirements of industry partners for participation and data sharing in the NFDI4Energy research data infrastructure (living version of Deliverable D3.1.2.2).",
+    "dcterms:publisher": "NFDI4Energy",
+    "dcterms:language": "en",
+    "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+    "dcterms:rights": "© NFDI4Energy consortium and contributors",
+    "dcterms:isVersionOf": "NFDI4Energy Deliverable D3.1.2.2 – Written, structured list of requirements",
+    "dcterms:conformsTo": "http://purl.org/dc/terms/"
+  }
+}
